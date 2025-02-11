@@ -11,8 +11,10 @@ FreeMoteToolkit : [download here](https://github.com/UlyssesWu/FreeMote/releases
 MArchiveBatchTool : [download here](https://github.com/farmerbb/RED-Project/releases) or found in the `tools/mabt` folder of my package  
 
 ### How to unpack / repack a file  
-To unpack myfile.psb.m : `MArchiveBatchTool.exe m unpack --keep myfile.psb.m zstd 8!7ZZnJAr/wfc 64`  and you will get `myile.psb`  
-
+To unpack myfile.psb.m : `MArchiveBatchTool.exe m unpack --keep myfile.psb.m zstd 8!7ZZnJAr/wfc 64` and you will get `myfile.psb`  
+or use `tools/mabt/m-unpack.bat myfile.psb.m` from my package  
+To repack myfile.psb : `MArchiveBatchTool.exe m pack --keep myfile.psb zstd 8!7ZZnJAr/wfc 64` to get `myfile.psb.m`  
+or use `tools/mabt/m-pack.bat myfile.psb` from my package  
 
 
 ## Create the box art  
