@@ -7,7 +7,7 @@ Welcome to the PCE-mini-USB-hack wiki!
 system/roms/(add .pce or .pcd file)
 
 ### Tools used
-FreeMoteToolkit : [download here](https://github.com/UlyssesWu/FreeMote/releases) or found in the `tools/fmt` folder of my package
+FreeMoteToolkit : [download here](https://github.com/UlyssesWu/FreeMote/releases) or found in the `tools/fmt` folder of my package  
 MArchiveBatchTool : [download here](https://github.com/farmerbb/RED-Project/releases) or found in the `tools/mabt` folder of my package  
 
 ### How to unpack / repack a file  
