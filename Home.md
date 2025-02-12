@@ -48,33 +48,10 @@ Unpack and deserialize the file and you should get the following files and folde
 > title_us_titleselect_us.resx.json  
 
 First open the `.resx.json` file, you should see something like this :  
-> {  
->   "PsbVersion": 4,  
->   "PsbType": "Motion", 
->   "Platform": "and",  
->   "CryptKey": null,  
->   "ExternalTextures": false,  
->   "Context": {},  
->   "Resources": {  
->     "0": "title_us_titleselect_jp/tex#001-texture.png",  
->     "1": "title_us_titleselect_jp/tex#000-texture.png"  
->   }  
-> }  
+![Capture d'écran 2025-02-12 224748](https://github.com/user-attachments/assets/cafb6dd2-99c5-4597-ab74-1279eabdd956)
   
 To add a new cover we need to add a resources so here we will add `"2": "title_us_titleselect_jp/tex#002-texture.png"` since here resources 0 and 1 are already used. Note that the number of the resource and the number of the `tex#00X` are not correlated. Update the file accordingly (don't forget the comma at the end of the line of resource "1"):  
-> {  
->   "PsbVersion": 4,  
->   "PsbType": "Motion", 
->   "Platform": "and",  
->   "CryptKey": null,  
->   "ExternalTextures": false,  
->   "Context": {},  
->   "Resources": {  
->     "0": "title_us_titleselect_jp/tex#001-texture.png",  
->     "1": "title_us_titleselect_jp/tex#000-texture.png"**,**  
->     **"2": "title_us_titleselect_jp/tex#002-texture.png"**  
->   }  
-> }  
+![Capture d'écran 2025-02-12 224649](https://github.com/user-attachments/assets/e7cb704f-2b93-4074-b8c4-5dfc8c70cd2f)
 
 Now rename your picture from `crush.converted.png` to `tex#002-texture.png` and place it in the title_us_titleselect_jp folder.  
   
