@@ -2,9 +2,15 @@ Welcome to the PCE-mini-USB-hack wiki!
 
 ## How to add a game:  
 ### Files that need to be updated :
-04x/config/title_prof.json  
-04x/config/title_mode.json  
-system/roms/(add .pce or .pcd file)
+game/04x/config/title_prof.psb.m  
+game/04x/config/title_mode.psb.m  
+game/04x/motion/title_(jp/us)_titleselect_(jp/us).psb.m  
+game/system/roms/(add .pce or .pcd file)  
+  
+Where 04x is :  
+040 for the PC Engine mini
+041 for the Turbografx-16 mini
+042 for the Coregrafx mini
 
 ### Tools used
 FreeMoteToolkit : [download here](https://github.com/UlyssesWu/FreeMote/releases) or found in the `tools/fmt` folder of my package  
@@ -19,15 +25,17 @@ or use `tools/mabt/m-pack.bat myfile.psb` from my package
 
 ## Create the box art  
 The image used for the CD box cover must be a PGN file with a 240x240 resolution, using RGBA 8bits format.  
-In this example, let's say we have such a file : `mycover.png`  
+In this example, let's say we have such a file : `crush.png`  
 Red and Blue channels must be swapped. To do this, you can use the `EmtConvert` tool from the FreeMoteToolkit:  
-`emtconvert.exe pixel -m Switch02 mycover.png` will give you a mycover-converted.png.  
-
+`emtconvert.exe pixel -m Switch02 crush.png` will give you a `crush.converted.png` file.  
+  
 ## Add the cover to the correct texture ressources  
-The picture file must now be added to the other covers pictures. Use the following table to determine which "motions .psb file you must edit:  
+The picture file must now be added to the other covers pictures. Use the following table to determine which motions .psb file you must edit:  
 If you have a Turbografx-16 mini, your region is `us`  
 If you have a PC Engine or Coregrafx mini, your region is `jp`  
 If you want to add the game to the TG16 lineup, use lineup `us`  
 If you want to add the game to the PC Engine/Coregrafx lineup, use lineup `jp`  
-The .psb file you need to edit is `system/motion/title_*region*_titleselect_*lineup*.psb.m`  
+The .psb file you need to edit is `game/04x/motion/title_*region*_titleselect_*lineup*.psb.m`  
 For example adding a game to the japanese pc engine lineup on a Turbografx-16 mini will require to edit `title_us_titleselct_jp.psb.m`  
+
+Unpack and deserialize the file and you should get in :  
