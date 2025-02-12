@@ -29,6 +29,9 @@ In this example, let's say we have such a file : `crush.png`
 Red and Blue channels must be swapped. To do this, you can use the `EmtConvert` tool from the FreeMoteToolkit:  
 `emtconvert.exe pixel -m Switch02 crush.png` will give you a `crush.converted.png` file.  
   
+![crush.png](https://github.com/user-attachments/assets/db3e73b2-ad49-4ca1-b958-abfdd3050bea) --> 
+![crush.converted.png](https://github.com/user-attachments/assets/28d2ee6b-6232-42fe-861b-c6fb96649a64)
+
 ## Add the cover to the correct texture ressources  
 The picture file must now be added to the other covers pictures. Use the following table to determine which motions .psb file you must edit:  
 If you have a Turbografx-16 mini, your region is `us`  
