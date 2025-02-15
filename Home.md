@@ -22,8 +22,32 @@ or use `tools/mabt/m-unpack.bat myfile.psb.m` from my package
 To repack myfile.psb : `MArchiveBatchTool.exe m pack --keep myfile.psb zstd 8!7ZZnJAr/wfc 64` to get `myfile.psb.m`  
 or use `tools/mabt/m-pack.bat myfile.psb` from my package  
 
+### How to deserialize / serialize a .psb file
 
-## Create the box art  
+To deserialize myfile.psb : `PsbDecompile.exe myfile.psb` from `tools/fmt` and you will get two files at least : `myfile.json` and `myfile.resx.json`
+To serialize myfile.json : `PsBuild.exe myfile.json` from `tools/fmt` to get `myfile.psb`
+
+## Steps to add a HuCard game
+
+In this tutorial, we will add the game "Devil's Crush" to a Turbografx-16 mini, to its Japan/PC Engine lineup.
+
+### Add the rom
+
+Our rom file is `DevilsCrush.pce`  
+Copy the rom file to the `game/system/roms` folder of the USB stick root directory.  
+Unpack the `game/04x/config/title_prof.psb.m` file and open the `title_prof.json` file.  
+  
+Need to add a line in "game_versions" ?  
+We are going to add a new "GAMEXXX" entry, positionned in `root/m2epi/version`. Note the number of the last GAMEXXX in your file. In my case it is GAME060 (in green below). Add the following block (in red below), and do not forget the comma "," before inserting it :  
+![Capture d'écran 2025-02-15 145351](https://github.com/user-attachments/assets/2f1aadaf-9572-40d3-9bfb-4f26d6b38ad0)
+  
+Since the system is case sensitive, make sure that the case of the rom path matches exactly the case of the name of the file.  
+Note or remember the `GAMEXXX` : this is the ID of the GAME that we will use in other files in the next steps. For me here it is `GAME061`.  
+The value for `"preamp"` can be 0, it doesn't seem to change anything.
+`"arch"` must be `"tg16"` for any TG16 or PC Engine/Coregrafx Hucard game. Other possible values are `"tg16cd"` for any CD game and `"sgx"` for a Supergrafx Hucard.  
+`"country"` must be `"jp"` if you want to add the game to the Japan/PC Engine/Goregrafx lineup, and `"us"` if you want to add the game to the TG16/US lineup.  
+
+### Create the box art  
 The image used for the CD box cover must be a PGN file with a 240x240 resolution, using RGBA 8bits format.  
 In this example, let's say we have such a file : `crush.png`  
 Red and Blue channels must be swapped. To do this, you can use the `EmtConvert` tool from the FreeMoteToolkit:  
