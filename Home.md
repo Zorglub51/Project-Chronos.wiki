@@ -88,10 +88,28 @@ To add a new cover we need to add a resources so here we will add `"2": "title_u
 Now rename your picture from `crush.converted.png` to `tex#002-texture.png` and place it in the title_us_titleselect_jp folder.  
   
 Open `title_us_titleselect_us.json` in your favorite editor to reference the new texture. The root structure looks like this:  
+
 ![Capture d'écran 2025-02-12 225010](https://github.com/user-attachments/assets/4bd2b94d-b840-4732-8809-170f3ebfc8fd)
   
 Take note of the last 4-digit "icon" number. In this example it is `0031` ...  
-![Capture d'écran 2025-02-12 225143](https://github.com/user-attachments/assets/b51014b2-7e55-4c00-9376-ddfb14839fd3)
+
+![Capture d'écran 2025-02-12 225143](https://github.com/user-attachments/assets/b51014b2-7e55-4c00-9376-ddfb14839fd3)  
   
 ... and add a new `"tex#002"` to the `"source"` root item, with a new `"icon"` structure by incrementing the last icon number you noted earlier, here we will choose `0032`, and with the following attributes and values:  
-![Capture d'écran 2025-02-12 225847](https://github.com/user-attachments/assets/2252e803-4d4c-459a-8274-11e9c801ab49)
+
+![Capture d'écran 2025-02-12 225847](https://github.com/user-attachments/assets/2252e803-4d4c-459a-8274-11e9c801ab49)  
+
+Now we need to add an item in `object/pkg/motion/layer/frameList`.  
+Have a look at the start of the file:  
+
+![Capture d'écran 2025-02-15 162202](https://github.com/user-attachments/assets/d39c750f-6cdc-471a-bcb0-c59e030ff6c3)  
+  
+Increase the value of `lastTime` by 1 (I increased it from 50 to 51 in this example).  
+Add an item to the frameList as follows (in blue in the picture below):  
+* for `"icon"` use the 4-digit icon number you created and added just previously (`0032` in this example)  
+* for `"src"` use the texture number you used when adding the image (`tex#002` in this example)  
+* for `"time"` increase the last frameList item time value by 1 (24 to 25 in this example)  
+  
+Finally increase the overall `"time"` value by 1 (from 50 to 51 in this example - in red in the picture below)  
+  
+![Capture d'écran 2025-02-15 163010](https://github.com/user-attachments/assets/f7bbcc12-1183-4b69-b852-471bf57295e9)  
