@@ -48,12 +48,7 @@ Note or remember the `GAMEXXX` : this is the ID of the GAME that we will use in 
 `"country"` must be `"jp"` if you want to add the game to the Japan/PC Engine/Goregrafx lineup, and `"us"` if you want to add the game to the TG16/US lineup.  
 
 Serialize and repack `game/04x/config/title_prof.json` into `game/04x/config/title_prof.psb.m`.  
-You can leave the `title_prof.resx.json` and `title_prof.json` files for further edits or delete them.
-
-At this point, the rom file is added, referenced and configured to run in the emulator. Now we need to add the configuration information for the user interface to show it.  
-
-## Add UI entry
-Unpack the `game/04x/config/title_mode-top.psb.m` file and open the `title_mode_top.json` file.  
+You can leave the `title_prof.resx.json` and `title_prof.json` files for further edits or delete them.  
 
 ## Add the box art  
 The image used for the CD box cover must be a PGN file with a 240x240 resolution, using RGBA 8bits format.  
@@ -113,3 +108,11 @@ Add an item to the frameList as follows (in blue in the picture below):
 Finally increase the overall `"time"` value by 1 (from 50 to 51 in this example - in red in the picture below)  
   
 ![Capture d'écran 2025-02-15 163010](https://github.com/user-attachments/assets/f7bbcc12-1183-4b69-b852-471bf57295e9)  
+
+Serialize and repack `game/04x/motion/title_*region*_titleselect_*lineup*.json` into `game/04x/motion/title_*region*_titleselect_*lineup*.psb.m`.  
+You can leave the `.resx.json` and `.json` files and the folder with textures for further edits or delete them.  
+
+## Add UI entry
+Unpack the `game/04x/config/title_mode-top.psb.m` file and open the `title_mode_top.json` file.  
+
+
