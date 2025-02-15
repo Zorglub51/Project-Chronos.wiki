@@ -115,4 +115,19 @@ You can leave the `.resx.json` and `.json` files and the folder with textures fo
 ## Add UI entry
 Unpack the `game/04x/config/title_mode-top.psb.m` file and open the `title_mode_top.json` file.  
 
+Before modifying the file, let's understand its content.  
+Here is the root structure of the JSON file :  
 
+![Capture d'écran 2025-02-15 174555](https://github.com/user-attachments/assets/d5f389f7-dd1c-4fef-8498-5a8cb9e83c56)  
+
+* "time" : contains the list of games displayed in the user interface of the console  
+* "titleNum" : is the number of entries in the PC Engine / Japan lineup  
+* "titleNumTG" : is the number of entries in the TG16 / US lineup  
+  
+Now here is what an item looks like :  
+
+![Capture d'écran 2025-02-15 175005](https://github.com/user-attachments/assets/8f904bad-4ffa-4e0a-8982-b6fab5d09b81)  
+
+The details of of every attribute is described in another section of this wiki.  
+By default, the PC Engine mini is configured to handle a maximum of 50 games per lineup : 50 TG16 games and 50 PC Engine games.  
+This number car be changed by editing the constant `MAX_TITLES` in `game/system/script/mode_title_select.nut`. This is not covered in this tutorial.
