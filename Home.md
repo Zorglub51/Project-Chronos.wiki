@@ -1,6 +1,6 @@
 Welcome to the PCE-mini-USB-hack wiki!  
 
-## How to add a game:  
+# How to add a game:  
 ### Files that need to be updated :
 game/04x/config/title_prof.psb.m  
 game/04x/config/title_mode.psb.m  
@@ -27,11 +27,11 @@ or use `tools/mabt/m-pack.bat myfile.psb` from my package
 To deserialize myfile.psb : `PsbDecompile.exe myfile.psb` from `tools/fmt` and you will get two files at least : `myfile.json` and `myfile.resx.json`
 To serialize myfile.json : `PsBuild.exe myfile.json` from `tools/fmt` to get `myfile.psb`
 
-## Steps to add a HuCard game
+# Steps to add a HuCard game
 
 In this tutorial, we will add the game "Devil's Crush" to a Turbografx-16 mini, to its Japan/PC Engine lineup.
 
-### Add the rom
+## Add the rom
 
 Our rom file is `DevilsCrush.pce`  
 Copy the rom file to the `game/system/roms` folder of the USB stick root directory.  
@@ -47,7 +47,9 @@ Note or remember the `GAMEXXX` : this is the ID of the GAME that we will use in 
 `"arch"` must be `"tg16"` for any TG16 or PC Engine/Coregrafx Hucard game. Other possible values are `"tg16cd"` for any CD game and `"sgx"` for a Supergrafx Hucard.  
 `"country"` must be `"jp"` if you want to add the game to the Japan/PC Engine/Goregrafx lineup, and `"us"` if you want to add the game to the TG16/US lineup.  
 
-### Create the box art  
+At this point, the rom file is added, referenced and configured to run in the emulator. Now we need to add the configuration information for the user interface to show it.  
+
+## Add the box art  
 The image used for the CD box cover must be a PGN file with a 240x240 resolution, using RGBA 8bits format.  
 In this example, let's say we have such a file : `crush.png`  
 Red and Blue channels must be swapped. To do this, you can use the `EmtConvert` tool from the FreeMoteToolkit:  
@@ -56,7 +58,7 @@ Red and Blue channels must be swapped. To do this, you can use the `EmtConvert` 
 ![crush.png](https://github.com/user-attachments/assets/db3e73b2-ad49-4ca1-b958-abfdd3050bea) --> 
 ![crush.converted.png](https://github.com/user-attachments/assets/28d2ee6b-6232-42fe-861b-c6fb96649a64)
 
-## Add the cover to the correct texture ressources  
+### Add the cover to the correct texture ressources  
 The picture file must now be added to the other covers pictures. Use the following table to determine which motions .psb file you must edit:  
 If you have a Turbografx-16 mini, your region is `us`  
 If you have a PC Engine or Coregrafx mini, your region is `jp`  
