@@ -38,12 +38,12 @@ Copy the rom file to the `game/system/roms` folder of the USB stick root directo
 Unpack the `game/04x/config/title_prof.psb.m` file and open the `title_prof.json` file.  
   
 Need to add a line in "game_versions" ?  
-We are going to add a new "GAMEXXX" entry, positionned in `root/m2epi/version`. Note the number of the last GAMEXXX in your file. In my case it is GAME060 (in green below). Add the following block (in red below), and do not forget the comma "," before inserting it :  
+We are going to add a new `"GAMEXXX"` entry, positionned in `root/m2epi/version`. Note the number of the last `GAMEXXX` in your file. In my case it is `GAME060` (in green below). Add the following block (in red below), and do not forget the comma "," before inserting it :  
 ![Capture d'écran 2025-02-15 145351](https://github.com/user-attachments/assets/2f1aadaf-9572-40d3-9bfb-4f26d6b38ad0)
   
 Since the system is case sensitive, make sure that the case of the rom path matches exactly the case of the name of the file.  
 Note or remember the `GAMEXXX` : this is the ID of the GAME that we will use in other files in the next steps. For me here it is `GAME061`.  
-The value for `"preamp"` can be 0, it doesn't seem to change anything.
+`"preamp"` can be 0, it doesn't seem to change anything.  
 `"arch"` must be `"tg16"` for any TG16 or PC Engine/Coregrafx Hucard game. Other possible values are `"tg16cd"` for any CD game and `"sgx"` for a Supergrafx Hucard.  
 `"country"` must be `"jp"` if you want to add the game to the Japan/PC Engine/Goregrafx lineup, and `"us"` if you want to add the game to the TG16/US lineup.  
 
