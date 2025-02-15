@@ -108,7 +108,7 @@ Increase the value of `lastTime` by 1 (I increased it from 50 to 51 in this exam
 Add an item to the frameList as follows (in blue in the picture below):  
 * for `"icon"` use the 4-digit icon number you created and added just previously (`0032` in this example)  
 * for `"src"` use the texture number you used when adding the image (`tex#002` in this example)  
-* for `"time"` increase the last frameList item time value by 1 (24 to 25 in this example)  
+* for `"time"` increase the last frameList item time value by 1 (24 to 25 in this example) --> note this number carefully and remember it as "image/time"  
   
 Finally increase the overall `"time"` value by 1 (from 50 to 51 in this example - in red in the picture below)  
   
