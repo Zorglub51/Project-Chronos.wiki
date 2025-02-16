@@ -9,8 +9,7 @@ game/system/roms/(add .pce or .pcd file)
   
 Where 04x is :  
 `040` for the PC Engine mini  
-`041` for the Turbografx-16 mini  
-`042` for the Coregrafx mini  
+`041` for the Turbografx-16 mini or Coregrafx mini  
 
 ### Tools used
 FreeMoteToolkit : [download here](https://github.com/UlyssesWu/FreeMote/releases) or found in the `tools/fmt` folder of my package  
