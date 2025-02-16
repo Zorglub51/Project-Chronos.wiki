@@ -129,7 +129,7 @@ Now here is what an item looks like :
 
 The details of of every attribute is described in another section of this wiki.  
 By default, the PC Engine mini is configured to handle a maximum of 50 games per lineup : 50 TG16 games and 50 PC Engine games.  
-This number car be changed by editing the constant `MAX_TITLES` in `game/system/script/mode_title_select.nut`. This is not covered in this tutorial.  
+This number car be changed by editing the constant `LINEUPMAX` in `game/system/script/mode_title_select.nut`. This is not covered in this tutorial.  
 The `items` are organized as follows :  
 * 1 to 50 : items describing games of the PC Engine / JP lineup with japanese titles  
 * 51 to 100 : items describing games of the TG16 / US lineup with japanese titles  
