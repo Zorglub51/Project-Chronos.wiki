@@ -1,6 +1,6 @@
 ### WARNING
 
-> * Any modification to your stock mini console carries an element of risk.  Corruption of internal storage, bricking, damage to hardware **_(see below)_**, and other unexpected symptoms may occur through use of this software.  
+> * Any modification to your stock mini console carries an element of risk.  Corruption of internal storage, bricking, and other unexpected symptoms may occur through use of this software.  
 # 
 At the most basic level, PCE-mini-USB-hack works in this way:
 1. Backup the console before making changes
@@ -54,7 +54,7 @@ Your mini console will now watch for a game folder stored on a connected USB mas
 #
 
 ### WARNING Part Deux
-* By now, the PC Engine mini community has demonstrated that these consoles can be unstable, particularly where the USB controller ports are concerned.  When selecting a USB mass storage device, remember to avoid "fancy" USB devices that might draw additional current.  This can be anything from USBs featuring glowing LEDs or other cosmetic features.  Newer devices such as a higher-capacity portable Solid State Drive may increase the risk of damage.  
+* By now, the PC Engine mini community has demonstrated that these consoles can be unstable, particularly where the USB controller ports are concerned.  PCE-mini-USB-hack is intended for use with a OTG cable plugged into the rear port of the system, leaving the controller ports free.
 > USE THIS MOD AT YOUR OWN RISK!
 
 
