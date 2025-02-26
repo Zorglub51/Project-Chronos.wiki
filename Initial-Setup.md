@@ -49,7 +49,8 @@ IV. **Create the game folder**
 V. **Install the USB Mod**
 * Select option 9 from the menu. After this process is done, the menu should reappear.  Power down the mini console.
 
-## Congratulations! Your mini console will now watch for a game folder stored on a connected USB mass storage device. If the folder is found, the modified gamelist as prepared in PCEMini Game Manager will be loaded instead of the stock gamelist stored on mini console internal storage.
+## Congratulations! 
+Your mini console will now watch for a game folder stored on a connected USB mass storage device. If the folder is found, the modified gamelist as prepared in PCEMini Game Manager will be loaded instead of the stock gamelist stored on mini console internal storage.
 #
 
 ### WARNING Part Deux
