@@ -6,7 +6,7 @@ At the most basic level, PCE-mini-USB-hack works in this way:
 1. Backup the console before making changes
 2. Extract the internal file system into a single folder
 3. Modify the contents of this folder to create new menu entries, boxarts, or deletions
-4. Copy the entire modified game folder to the root of a **SAFE** USB mass storage device
+4. Copy the entire modified game folder to the root of a USB mass storage device
 5. Plug the USB mass storage device into the mini console via OTG cable or front USB ports
 6. Power on and enjoy! 
     - Modified gamelist will be displayed while USB mass storage is connected.
