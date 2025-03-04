@@ -15,7 +15,7 @@ IP : 169.254.13.37
 user : root  
 password :  
 Use FTP to copy your file to `/usr/game` (**not** `/usr/local` ! there is not enough room there)  
-Use SSH to gzip the file, make a backup of the original wait.gz and place yours at its place (assuming your image converted image filename is "wait"):  
+Use SSH to gzip the file, make a backup of the original wait.gz and place yours at its place (assuming your converted image filename is "wait"):  
 `gzip /usr/game/wait`  
 `mv /usr/local/wait.gz /usr/local/wait.gz.old`  
 `mv wait.gz /usr/local/wait.gz`  
