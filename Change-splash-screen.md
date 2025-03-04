@@ -6,6 +6,17 @@ To be displayed on the screen, it is directly written to the framebuffer device 
 
 # Image format  
 To be displayed correctly on the screen by the console, the image needs to be in BGRA8 format, meaning 8 bits per color channel per pixel, with Blue, Green, Red and Alpha channels in that order. It must be raw format, uncompressed.  
-Imagemagick can be used to convert your own picture with `convert yourimage.ext -depth bgra:wait`
+Imagemagick can be used to convert your own picture with `convert yourimage.ext -depth bgra:wait`  
+The converted file should be exactly 3,686,400 bytes (= 4 x 1280 x 720)  
 
 # Updating the files  
+FTP and SSH connections are available after the hack is injected on the console (root, no password).
+IP : 169.254.13.37  
+user : root  
+password :  
+Use FTP to copy your file to `/usr/game` (**not** `/usr/local` ! there is not enough room)  
+Use SSH to gzip the file, make a backup of the original wait.gz and place yours at its place (assuming your image converted image filename is "wait"):  
+`gzip /usr/game/wait`  
+`mv /usr/local/wait.gz /usr/local/wait.gz.old`  
+`mv wait.gz /usr/local/wait.gz`  
+
