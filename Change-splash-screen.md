@@ -10,11 +10,11 @@ Imagemagick can be used to convert your own picture with `convert yourimage.ext 
 The converted file should be exactly 3,686,400 bytes (= 4 x 1280 x 720)  
 
 # Updating the files  
-FTP and SSH connections are available after the hack is injected on the console (root, no password).
+FTP and SSH connections are available after the hack is injected on the console (root, no password).  
 IP : 169.254.13.37  
 user : root  
 password :  
-Use FTP to copy your file to `/usr/game` (**not** `/usr/local` ! there is not enough room)  
+Use FTP to copy your file to `/usr/game` (**not** `/usr/local` ! there is not enough room there)  
 Use SSH to gzip the file, make a backup of the original wait.gz and place yours at its place (assuming your image converted image filename is "wait"):  
 `gzip /usr/game/wait`  
 `mv /usr/local/wait.gz /usr/local/wait.gz.old`  
