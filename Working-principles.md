@@ -1,8 +1,10 @@
 Two partitions are modified :  
-Partition 6 with the Linux Kernel : we change the original kernel by a new one, which is built from the same original sources but with all USB devices unlocked. The original kernel prevents non original hardware (HORI joypads) to be connected on any USB port, and thus prevents USB sticks to be plugged in and used as external storage.  
+## Partition 6 
+with the Linux Kernel : we change the original kernel by a new one, which is built from the same original sources but with all USB devices unlocked. The original kernel prevents non original hardware (HORI joypads) to be connected on any USB port, and thus prevents USB sticks to be plugged in and used as external storage.  
 So the only modification we bring is this, enabling USB devices to be plugged in. And all is built from the original sources provided on Konami's website.  
 
-Partition 7 with a little addon to the original Linux configuration.  
+## Partition 7 
+with a little addon to the original Linux configuration.  
   
 First we need to mount all USB "mass storage" devices plugged in at system startup : we use udev.  
 In `/etc/udev/rules.d` we add the file `99-automount.rules` with the following line:  
