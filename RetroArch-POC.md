@@ -17,8 +17,9 @@ Steps:
 In this example, the `ra_sonic2` and `setup_inotifyd` scripts are in `/usr/game` next to `m2engage`  
 
 Known limitations:  
-The m2engage UI only recognizes the original HORI 2 button joypads, even if the console's kernel is modified to accept any USB device.  
-Workaround : RetroArch will properly recognize and work with any joypad, and can be launched at startup time to bypass m2engage.
+The m2engage UI only recognizes the original HORI 2 button joypads, even if the console's kernel is modified to accept any USB device. This means that launching a game with RetroArch limits the games you can play to 2 button + run + select.  
+Workaround #1 : RetroArch will properly recognize and work with any joypad, and can be launched at startup time to bypass m2engage.  
+Workaround #2 : Write a driver that will translate the custom joypad's keycodes to the hard-coded keycodes in m2engage.  
   
 Additional information:  
 I used a RetroArch binary and package from the Lunar project. In order to use it with the original HORI PC Engine mini joypad, I had to add the following configuration to a `HORI CO.,LTD. PCEngine PAD.cfg` file to be added to the `retroarch\config\retroarch\autoconfig\udev` directory:  
