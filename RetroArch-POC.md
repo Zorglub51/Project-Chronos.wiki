@@ -14,4 +14,25 @@ Steps:
 ./retroarch/retroarch -c ./retroarch/config/retroarch/retroarch_DEFAULT.cfg -L ./retroarch/config/retroarch/cores/genesis_plus_gx_libretro.so ./retroarch/roms/genesis/sonic2.md  
 /etc/init.d/gameapp start  
 ````
-In this example, the `ra_sonic2` and `setup_inotifyd` scripts are in `/usr/game` next to `m2engage`
+In this example, the `ra_sonic2` and `setup_inotifyd` scripts are in `/usr/game` next to `m2engage`  
+
+Known limitations:  
+The m2engage UI only recognizes the original HORI 2 button joypads, even if the console's kernel is modified to accept any USB device.  
+Workaround : RetroArch will properly recognize and work with any joypad, and can be launched at startup time to bypass m2engage.
+  
+Additional information:  
+I used a RetroArch binary and package from the Lunar project. In order to use it with the original HORI PC Engine mini joypad, I had to add the following configuration to a `HORI CO.,LTD. PCEngine PAD.cfg` file to be added to the `retroarch\config\retroarch\autoconfig\udev` directory:  
+````
+input_driver = "udev"  
+input_device = "HORI CO.,LTD. PCEngine PAD"  
+input_vendor_id = "3853"  
+input_product_id = "312"  
+input_b_btn = "1"  
+input_select_btn = "8"  
+input_start_btn = "9"  
+input_up_btn = "h0up"  
+input_a_btn = "2"  
+input_down_btn = "h0down"  
+input_left_btn = "h0left"  
+input_right_btn = "h0right"  
+````
