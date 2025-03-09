@@ -1,6 +1,3 @@
-Welcome to the PCE-mini-USB-hack wiki!  
-
-# How to add a game:  
 ### Files that need to be updated :
 game/04x/config/title_prof.psb.m  
 game/04x/config/title_mode.psb.m  
