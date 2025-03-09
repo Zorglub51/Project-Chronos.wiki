@@ -1,6 +1,6 @@
 ### WARNING
 
-> * Any modification to your stock mini console carries an element of risk.  Corruption of internal storage, bricking, and other unexpected symptoms may occur through use of this software.  
+> * Any modification to your stock mini console carries an element of risk.  Corruption of internal storage, bricking, and other unexpected symptoms may occur. Use any of this content and tools at your own discretion and risks.  
 # 
 At the most basic level, PCE-mini-USB-hack works in this way:
 1. Backup the console before making changes
