@@ -42,6 +42,8 @@ Note or remember the `GAMEXXX` : this is the ID of the GAME that we will use in 
 `"preamp"` can be 0, it doesn't seem to change anything.  
 `"arch"` must be `"tg16"` for any TG16 or PC Engine/Coregrafx Hucard game. Other possible values are `"tg16cd"` for any CD game and `"sgx"` for a Supergrafx Hucard.  
 `"country"` must be `"jp"` if you want to add the game to the Japan/PC Engine/Goregrafx lineup, and `"us"` if you want to add the game to the TG16/US lineup.  
+  
+`TO BE ADDED : need to add a game_version as well`  
 
 Serialize and repack `game/04x/config/title_prof.json` into `game/04x/config/title_prof.psb.m`.  
 You can leave the `title_prof.resx.json` and `title_prof.json` files for further edits or delete them.  
