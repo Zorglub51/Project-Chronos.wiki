@@ -139,7 +139,7 @@ Each new game must have two entries in the items list : one for japanese title, 
 We want to add our game to the PC Engine lineup, so we must configure one item in the 001-050 section, and one item in the 101-150 section.  
 Find the first item in this section that has "DUMMY" for its "regionTag" and its "name".  
 Update the attributes values as follows:  
-* ccolor : 0 for a black CD blox, 1 for a white CD  
+* ccolor : 0 for a black CD blox, 1 for a white CD, 3 for Supergrafx or larger and boxless covers  
 * csize : 0 for HuCard  
 * image : copy the time/image number you created earlier, used to reference the cover texture (25 in this example)  
 * name : "Devilscrush" for example, this string is not used to be displayed on the screen so it doesn't really matter what you put  
