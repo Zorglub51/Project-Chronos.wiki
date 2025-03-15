@@ -140,7 +140,7 @@ We want to add our game to the PC Engine lineup, so we must configure one item i
 Find the first item in this section that has "DUMMY" for its "regionTag" and its "name".  
 Update the attributes values as follows:  
 * ccolor : 0 for a black CD blox, 1 for a white CD, 3 for Supergrafx or larger and boxless covers  
-* csize : 0 for HuCard  
+* csize : 0 for PC Engine HuCard, 1 for Supergrafx, 2 for CDROM², 3 for Super CDROM², 4 for Arcade CDROM   
 * image : copy the time/image number you created earlier, used to reference the cover texture (25 in this example)  
 * name : "Devilscrush" for example, this string is not used to be displayed on the screen so it doesn't really matter what you put  
 * players : the number of maximum players for your game, 2 for Devil's Crush  
