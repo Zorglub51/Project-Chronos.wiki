@@ -12,7 +12,7 @@
 
 ## F.A.Q.  (Note: click [here](https://github.com/Zorglub51/PCE-mini-USB-hack/issues) for more detail on known issues)
 **Q: Where do I place all these files?**
->A: There are two primary paths.  Choose one below: <br> &nbsp;&nbsp;&nbsp;&nbsp;1. Copy the entire contents of the release to a blank USB drive and follow the steps above.  This requires more space on the drive itself and PCE Mini Game Manager may be slower depending on the specs of the USB drive. <br> &nbsp;&nbsp;&nbsp;&nbsp;2. Extract the release into some folder on the desktop PC.  After completing steps 1-6, perform step 7 by copying only the game folder to the USB drive.  This allows quicker operations in PCE Mini Game Manager , essentially deferring the delay until absolutely necessary.
+>A: There are two primary paths.  Choose one below: <br> &nbsp;&nbsp;&nbsp;&nbsp;1. Copy the entire contents of the release to a blank USB drive and follow the steps above.  This requires more space on the drive itself and PCE Mini Game Manager may be slower depending on the specs of the USB drive. <br> <br>&nbsp;&nbsp;&nbsp;&nbsp;2. Extract the release into some folder on the desktop PC.  After completing steps 1-6, perform step 7 by copying only the game folder to the USB drive.  This allows quicker operations in PCE Mini Game Manager , essentially deferring the delay until absolutely necessary.
 <br>
 
 **Q: Why am I not seeing any new games on the mini frontend?**
