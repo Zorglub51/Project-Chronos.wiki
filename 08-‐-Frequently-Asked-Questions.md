@@ -23,6 +23,10 @@
 >A: Make sure the micro USB cable is one that can carry data!  Plenty of micro USB cables lack data lines and are only designed to supply power.  **Most micro USB data cables should cause the PC operating system to react with a "device connected" sound effect and/or notification.**  To avoid detection issues caused by "sleeping" or idle USB port behavior, connection to a desktop PC USB port is recommended.
 <br>
 
+**Q: Why am I getting a warning about video card drivers when I run PMGM?**
+>A: Your video card may not be able to use Vulkan or Direct3D 12.  This can be worked around by starting PMGM from the command line with the following parameter: `pmgm.exe --rendering-driver opengl3`  Please note this may require a screen resolution change.
+<br>
+
 **Q: Why does certain boxart look incorrect in PMGM?**
 >A: Boxart for stock games were initially stored using a different technique than the technique used by PCE Mini Game Manager.  As a consequence, some boxart such as Galaga '88 or Spriggan Mark II may display incorrectly in PMGM.  This should only be cosmetic and affected games should continue to play normally on the mini.
 <br>
