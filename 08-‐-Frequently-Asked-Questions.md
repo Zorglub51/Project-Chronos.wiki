@@ -24,7 +24,8 @@
 <br>
 
 **Q: Why am I getting a warning about video card drivers when I run PMGM?**
->A: Your video card may not be able to use Vulkan or Direct3D 12.  This can be worked around by starting PMGM from the command line with the following parameter: `pmgm.exe --rendering-driver opengl3`  Please note this may require a screen resolution change.
+>A: Your video card may not be able to use Vulkan or Direct3D 12.  This can be worked around by starting PMGM from the command line with the following parameter: `pmgm.exe --rendering-driver opengl3`  Please note this may require a screen resolution change.  
+[Youtube help video](https://youtu.be/U-65eIhBqLc?si=9SMvwmRm2lxeXkIY)
 <br>
 
 **Q: Why does certain boxart look incorrect in PMGM?**
