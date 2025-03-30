@@ -3,11 +3,11 @@
 
 
 **Pre-requisites:**
-_PCEMini Game Manager (or PMGM) looks for a folder named "game" located in the same folder as where the program executable is launched.  This folder is best created by using the "Extract from Backup" option in the Setup application._
+_Project Chronos Editor (or PCEd) looks for a folder named "game" located in the same folder as where the program executable is launched.  This folder is best created by using the "Extract from Backup" option in the Setup application._
 
 ## Starting the Application
-Execute pmgm.exe.  After a brief intro image, the primary window (listed below as "Lineup") will appear displaying a chosen game lineup derived from the "game" folder.
-* Remember: This program ONLY makes changes to the game folder extracted from a NAND backup described in [Initial Setup](https://github.com/Zorglub51/PCE-mini-USB-hack/wiki/Initial-Setup).  Adding, Editing, and Deleting via PMGM will not modify any files on the mini system itself. 
+Execute ProjectChronosEditor.exe.  After a brief intro image, the primary window (listed below as "Lineup") will appear displaying a chosen game lineup derived from the "game" folder.
+* Remember: This program ONLY makes changes to the game folder extracted from a NAND backup described in [Initial Setup](https://github.com/Zorglub51/PCE-mini-USB-hack/wiki/Initial-Setup).  Adding, Editing, and Deleting via PCEd will not modify any files on the mini system itself. 
 
 ## Using the Application
 
@@ -68,5 +68,5 @@ An Edit Game dialog will appear:
 
 
 Click the Save button after making adjustments to the title display, title banner, file path, and other metrics in order to save the changes to the item.  A new cover image can be used by dragging the desired image into the white square to the right.  
-* Please note that PMGM will **NOT** allow direct edits to cover art for the games already included on the mini system, due to way these images are stored.  To change the boxart for a stock game, delete the item and re-add it to the library via the Add Game button using the desired boxart.
+* Please note that PCEd will **NOT** allow direct edits to cover art for the games already included on the mini system, due to way these images are stored.  To change the boxart for a stock game, delete the item and re-add it to the library via the Add Game button using the desired boxart.
 
