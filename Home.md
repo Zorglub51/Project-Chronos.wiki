@@ -1,1 +1,1 @@
-Welcome to the PCE-mini-USB-hack wiki!
+Welcome to the Project Chronos wiki!
