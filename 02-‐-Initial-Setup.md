@@ -2,7 +2,7 @@
 
 > * Any modification to your stock mini console carries an element of risk.  Corruption of internal storage, bricking, and other unexpected symptoms may occur. Use any of this content and tools at your own discretion and risks.  
 # 
-At the most basic level, PCE-mini-USB-hack works in this way:
+At the most basic level, Project Chronos in this way:
 1. Backup the console before making changes
 2. Extract the internal file system into a single folder
 3. Modify the contents of this folder to create new menu entries, boxarts, or deletions
@@ -44,17 +44,17 @@ III. **Backup the internal storage**
 * Select option 3 from the menu.  A series of progress meters will be displayed as the BACKUP folder is created and populated with the contents of each mini console system partition.
 
 IV. **Create the game folder**
-* Select option 4 from the menu.  This option works on the BACKUP folder already created on the PC and can be done at any time to essentially get a "fresh extract".  Using this option will result in a folder named "game".  This folder contains the files that will eventually be copied to the USB mass storage device to enjoy the mod.  See here for help with adding and removing items in this folder: [Using PCEMini Game Manager](https://github.com/Zorglub51/PCE-mini-USB-hack/wiki/Using-PCEMini-Game-Manager)
+* Select option 4 from the menu.  This option works on the BACKUP folder already created on the PC and can be done at any time to essentially get a "fresh extract".  Using this option will result in a folder named "game".  This folder contains the files that will eventually be copied to the USB mass storage device to enjoy the mod.  See here for help with adding and removing items in this folder: [Using Project Chronos Editor](https://github.com/Zorglub51/Project-Chronos/wiki/03-%E2%80%90-Using-Project-Chronos-Editor)
 
 V. **Install the USB Mod**
 * Select option 9 from the menu. After this process is done, the menu should reappear.  Power down the mini console.
 
 **Congratulations!** 
-Your mini console will now watch for a game folder stored on a connected USB mass storage device. If the folder is found, the modified gamelist as prepared in PCEMini Game Manager will be loaded instead of the stock gamelist stored on mini console internal storage.
+Your mini console will now watch for a game folder stored on a connected USB mass storage device. If the folder is found, the modified gamelist as prepared in Project Chronos Editor will be loaded instead of the stock gamelist stored on mini console internal storage.
 #
 
 ### WARNING Part Deux
-* By now, the PC Engine mini community has demonstrated that these consoles can be unstable, particularly where the USB controller ports are concerned.  PCE-mini-USB-hack is intended for use with a OTG cable plugged into the rear port of the system, leaving the controller ports free.
+* By now, the PC Engine mini community has demonstrated that these consoles can be unstable, particularly where the USB controller ports are concerned.  Project Chronos is intended for use with a OTG cable plugged into the rear port of the system, leaving the controller ports free.
 > USE THIS MOD AT YOUR OWN RISK!
 
 
